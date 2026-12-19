@@ -593,8 +593,8 @@
     <div class="hero-left">
       <p class="hero-greeting">Olá, eu sou</p>
       <h1 class="hero-title">Lucimara <em>Reis</em></h1>
-      <p class="hero-role">UGC Creator 40+<br>Beleza, bem-estar, lifestyle e UGC Tech</p>
-      <p class="hero-tagline">Vídeos UGC para marcas que vendem para a mulher 40+. Experiência em vendas, roteiro e gravação feitos por mim, com olhar de quem entende o cliente.</p>
+      <p class="hero-role">UGC Creator 40+<br>Beleza, bem-estar e lifestyle</p>
+      <p class="hero-tagline">Experiência em vendas e tato com cliente.<br>Conteúdo com olhar de quem entende o cliente.</p>
       <div class="hero-actions">
         <a href="#portfolio" class="btn btn-solid">ver meus vídeos</a>
         <a href="https://wa.me/5531988229641?text=Ol%C3%A1%2C%20Lucimara%21%20Quero%20enviar%20um%20briefing%20para%20um%20conte%C3%BAdo%20UGC.%0A%0AMarca%3A%0AProduto%3A%0AObjetivo%3A%0APrazo%3A%0AOnde%20o%20conte%C3%BAdo%20vai%20veicular%3A" target="_blank" rel="noopener" class="btn btn-outline">enviar briefing</a>
@@ -717,10 +717,10 @@
     <div class="about-text">
       <p class="eyebrow">sobre mim</p>
       <p class="about-tagline">40+ · UGC Creator · Belo Horizonte</p>
-      <p>Sou Lucimara Reis, criadora UGC 40+ com experiência em vendas e apresentação de produtos. Uso esse olhar para transformar dúvidas do consumidor em conteúdos naturais, mostrando os detalhes que ajudam na decisão de compra.</p>
+      <p>Sou Lucimara Reis, criadora UGC 40+ com experiência em vendas, tato com cliente e apresentação de produtos. Uso esse olhar para transformar dúvidas do consumidor em conteúdos naturais, mostrando os detalhes que ajudam na decisão de compra.</p>
       <ul class="about-destaques">
         <li>Comunicação natural e próxima.</li>
-        <li>Experiência em vendas e atendimento.</li>
+        <li>Experiência em vendas e atendimento ao cliente.</li>
         <li>Demonstração de produtos na vida real.</li>
       </ul>
       <p class="signature">Lucimara Reis</p>
@@ -845,26 +845,26 @@
   // Os demais só aparecem depois que a pessoa clica em "ver mais trabalhos".
   // "formato" = etiqueta curta mostrada abaixo do vídeo (Demonstração, Unboxing, Depoimento, Conteúdo narrado, Lifestyle...).
   const PORTFOLIO_ITEMS = [
+    { title: 'Oyara Beauty Harmonizar: ritual de equilíbrio', categoria: 'Beleza', youtubeId: 'UEEXAuH7oPo', capa: 'capas/oyara-harmonizar.jpg', formato: 'Ritual sensorial', destaque: true },
     { title: 'Ziva Saúde Íntima Sem Tabu', categoria: 'Bem-estar', youtubeId: 'jMEjh7HYNdY', capa: 'capas/ziva-saude-intima.jpg', formato: 'Depoimento sem tabu', destaque: true },
-    { title: 'Ziva: unboxing do box', categoria: 'Bem-estar', youtubeId: 'vTW9YQQp-h8', capa: 'capas/ziva-unboxing.jpg', formato: 'Unboxing', destaque: true },
-    { title: 'SOUFIT Creatina 3 em 1 na rotina 40+', categoria: 'Bem-estar', youtubeId: 'Ui2rjdTTltY', capa: 'capas/soufit-creatina.jpg', formato: 'Rotina e treino 40+', destaque: true },
+    { title: 'Nescafé Dolce Gusto: unboxing em casa', categoria: 'Lifestyle', youtubeId: 'PkcWKAhvmfE', capa: "Fotos%20do%20portifolio/Capa%20video%20umboxing.jpeg", formato: 'Unboxing', destaque: true },
     { title: 'Hollyland Lark M3: teste de áudio', categoria: 'UGC Tech', youtubeId: 'QerG6mFZT4E', capa: 'capas/hollyland-lark-m3.jpg', formato: 'Bastidor tech · teste de áudio', destaque: true },
-    { title: 'Oyara Beauty Florescer: sérum firmador', categoria: 'Beleza', youtubeId: 'Vhaj2wrFVKQ', capa: 'capas/oyara-florescer.jpg', formato: 'Ritual sensorial', destaque: true },
-    { title: 'Nestlé Vital: ritual noturno', categoria: 'Bem-estar', youtubeId: 'hOjvuJp-wOs', capa: 'capas/nestle-vital.jpg', formato: 'Depoimento e ritual', destaque: true },
+    { title: 'SOUFIT Creatina 3 em 1 na rotina 40+', categoria: 'Bem-estar', youtubeId: 'Ui2rjdTTltY', capa: 'capas/soufit-creatina.jpg', formato: 'Rotina e treino 40+', destaque: true },
     { title: 'Makeup PRO: teste de base na loja', categoria: 'Beleza', youtubeId: '0rGQkMUFHLU', capa: 'capas/makeup-pro.jpg', formato: 'Teste na loja', destaque: true },
-    { title: "L'Oréal Absolut Repair Molecular: rotina capilar", categoria: 'Beleza', youtubeId: 'uDWejYLHUKY', capa: 'capas/loreal-absolut-repair.jpg', formato: 'Rotina capilar', destaque: true },
-    { title: 'Minimal Sérum GHK-CU depois dos 40', categoria: 'Beleza', youtubeId: 'OiuBXKk--KY', capa: 'capas/minimal-ghk-cu.jpg', formato: 'Demonstração na rotina', destaque: false },
-    { title: 'Nescafé Dolce Gusto: unboxing em casa', categoria: 'Lifestyle', youtubeId: 'PkcWKAhvmfE', capa: "Fotos%20do%20portifolio/Capa%20video%20umboxing.jpeg", formato: 'Unboxing', destaque: false },
-    { title: 'Oyara Beauty Harmonizar: ritual de equilíbrio', categoria: 'Beleza', youtubeId: 'UEEXAuH7oPo', capa: 'capas/oyara-harmonizar.jpg', formato: 'Ritual sensorial', destaque: false },
+    { title: 'Nestlé Leite Moça na mesa posta', categoria: 'Lifestyle', youtubeId: 'V1KkCDmo7og', capa: 'mesa%20posta%20Mo%C3%A7a.jpeg', formato: 'Casa e lifestyle', destaque: true },
+    { title: 'Fone Basike no treino', categoria: 'UGC Tech', youtubeId: 'l4k6HZBeilQ', capa: 'capas/fone-basike.jpg', formato: 'Teste de uso', destaque: true },
     { title: 'Oyara Beauty Despertar: luminosidade da manhã', categoria: 'Beleza', youtubeId: 'ST4CmgfruA0', capa: 'capas/oyara-despertar.jpg', formato: 'Ritual sensorial', destaque: false },
+    { title: 'Nestlé Vital: ritual noturno', categoria: 'Bem-estar', youtubeId: 'hOjvuJp-wOs', capa: 'capas/nestle-vital.jpg', formato: 'Depoimento e ritual', destaque: false },
+    { title: "L'Oréal Absolut Repair Molecular: rotina capilar", categoria: 'Beleza', youtubeId: 'uDWejYLHUKY', capa: 'capas/loreal-absolut-repair.jpg', formato: 'Rotina capilar', destaque: false },
+    { title: 'Oyara Beauty Florescer: sérum firmador', categoria: 'Beleza', youtubeId: 'Vhaj2wrFVKQ', capa: 'capas/oyara-florescer.jpg', formato: 'Ritual sensorial', destaque: false },
     { title: 'Oyara Beauty Renascer: renovação da pele', categoria: 'Beleza', youtubeId: 'BbxGze-m_x4', capa: 'capas/oyara-renascer.jpg', formato: 'Ritual sensorial', destaque: false },
+    { title: 'Ziva: unboxing do box', categoria: 'Bem-estar', youtubeId: 'vTW9YQQp-h8', capa: 'capas/ziva-unboxing.jpg', formato: 'Unboxing', destaque: false },
+    { title: 'Minimal Sérum GHK-CU depois dos 40', categoria: 'Beleza', youtubeId: 'OiuBXKk--KY', capa: 'capas/minimal-ghk-cu.jpg', formato: 'Demonstração na rotina', destaque: false },
     { title: 'SOUFIT: unboxing Super Fibras e Creatina', categoria: 'Bem-estar', youtubeId: '7FyBoSFuC_8', capa: 'Soufit%20(1).JPEG', formato: 'Unboxing', destaque: false },
     { title: 'Creamy Skincare na rotina 40+', categoria: 'Beleza', youtubeId: 'AI9EBIH4CQM', capa: 'Fotos%20do%20portifolio/capa-skincare.PNG', formato: 'Skincare na rotina', destaque: false },
     { title: 'lio. lenços para oleosidade', categoria: 'Beleza', youtubeId: 'NhxP260t1e0', capa: 'P13.jpeg', formato: 'Demonstração de uso', destaque: false },
-    { title: 'Nestlé Leite Moça na mesa posta', categoria: 'Lifestyle', youtubeId: 'V1KkCDmo7og', capa: 'mesa%20posta%20Mo%C3%A7a.jpeg', formato: 'Casa e lifestyle', destaque: false },
     { title: '3 looks de academia depois dos 40', categoria: 'Bem-estar', youtubeId: 'I86MxvOp4sA', capa: 'Fotos%20do%20portifolio/Capa%203%20looks.jpeg', posicao: 'center top', formato: 'Looks de treino', destaque: false },
     { title: "L'Oréal Paris Hair Care na rotina", categoria: 'Beleza', youtubeId: 'a8Ji5Qcw0Ro', capa: "Fotos%20do%20portifolio/Capa%20HAIR%20CARE%20LOREAL-%20PARIS.PNG", formato: 'Rotina capilar', destaque: false },
-    { title: 'Fone Basike no treino', categoria: 'UGC Tech', youtubeId: 'l4k6HZBeilQ', capa: 'capas/fone-basike.jpg', formato: 'Teste de uso', destaque: false },
   ];
   try {
   PORTFOLIO_ITEMS.forEach(item => {
