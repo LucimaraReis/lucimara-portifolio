@@ -404,17 +404,42 @@
   }
   .galeria-foto:hover{ transform: translateY(-4px); box-shadow: 0 16px 32px rgba(43,46,34,.2); }
 
-  /* ============================== DEPOIMENTOS ============================== */
-  .depoimentos-grid{
-    display:grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.4rem;
-    max-width: 1000px; margin: 2.5rem auto 0;
+  /* ============================== FEEDBACKS ============================== */
+  .feedbacks{ background: linear-gradient(180deg, var(--verde-claro), var(--bege-rosado)); }
+  .feedbacks-grid{
+    display:grid; grid-template-columns: repeat(2, 1fr); gap: 1.6rem; align-items: start;
+    max-width: 1040px; margin: 3rem auto 0;
   }
-  .depoimento-card{
-    padding: 1.8rem; border-radius: 18px; background: var(--off-white);
-    border: 1px solid rgba(74,90,52,.15);
+  .feedback-card{
+    display:flex; flex-direction:column; padding: 2.4rem 2.2rem 2.2rem; border-radius: 22px;
+    background: var(--off-white); border: 1px solid rgba(74,90,52,.16);
+    box-shadow: 0 18px 40px rgba(43,46,34,.10);
   }
-  .depoimento-texto{ font-family: var(--font-italic); font-style:italic; font-size: 1.05rem; color: var(--texto); margin-bottom: .8rem; }
-  .depoimento-autor{ font-size: .78rem; letter-spacing:.08em; text-transform:uppercase; color: var(--vinho); }
+  .feedback-logo-wrap{
+    height: 64px; display:flex; align-items:center; margin-bottom: 1.4rem;
+  }
+  .feedback-logo{ max-width: 190px; max-height: 64px; object-fit: contain; border-radius: 8px; }
+  .feedback-marca{
+    font-size: .72rem; letter-spacing:.22em; text-transform:uppercase;
+    color: var(--vinho); margin-bottom: 1rem;
+  }
+  .feedback-destaque{
+    font-family: var(--font-italic); font-style:italic; font-size: 1.35rem;
+    line-height: 1.45; color: var(--vinho); margin-bottom: 1.4rem;
+  }
+  .feedback-print{
+    display:block; width:100%; height:auto; border-radius: 16px;
+    border: 1px solid rgba(74,90,52,.16); background:#fff;
+    box-shadow: 0 12px 28px rgba(43,46,34,.10);
+  }
+  .feedback-legenda{
+    margin-top: 1rem; font-size: .78rem; letter-spacing:.08em;
+    text-transform:uppercase; color: var(--texto-suave);
+  }
+  @media (max-width: 820px){
+    .feedbacks-grid{ grid-template-columns: 1fr; max-width: 620px; }
+    .feedback-card{ padding: 2rem 1.6rem; }
+  }
   /* ============================== RESULTADOS ============================== */
   .results{ background: var(--vinho); color: var(--off-white); }
   .results em{ color: var(--rosa-claro); }
@@ -539,6 +564,7 @@
         <a href="#home">home</a>
         <a href="#sobre">sobre</a>
         <a href="#portfolio">trabalhos</a>
+        <a href="#feedbacks">feedbacks</a>
         <a href="https://wa.me/5531988229641" target="_blank" rel="noopener">contato</a>
       </nav>
       <a href="https://wa.me/5531988229641" target="_blank" rel="noopener" class="btn btn-outline nav-cta">trabalhe comigo</a>
@@ -553,6 +579,7 @@
     <a href="#home">home</a>
     <a href="#sobre">sobre</a>
     <a href="#portfolio">trabalhos</a>
+    <a href="#feedbacks">feedbacks</a>
     <a href="https://wa.me/5531988229641" target="_blank" rel="noopener">contato</a>
     <a href="https://wa.me/5531988229641" target="_blank" rel="noopener" class="btn btn-outline">trabalhe comigo</a>
   </div>
@@ -638,9 +665,12 @@
       <div class="marca-card"><img class="marca-logo" src="sou%20fit.png" alt="SOUFIT"></div>
       <div class="marca-card"><img class="marca-logo" src="basike.jpg" alt="basike"></div>
       <div class="marca-card"><img class="marca-logo" src="Leite_Mo%C3%A7a.jpg" alt="Nestlé Moça"></div>
+      <div class="marca-card"><img class="marca-logo" src="logos/nestle-vital-logo.png" alt="Nestlé Vital"></div>
       <div class="marca-card"><img class="marca-logo" src="WhatsApp%20Image%202026-09-29%20at%2015.19.54.jpeg" alt="Minimal Skincare"></div>
       <div class="marca-card"><img class="marca-logo" src="logos/makeup-pro-logo.png" alt="Makeup PRO"></div>
       <div class="marca-card"><img class="marca-logo" src="logos/hollyland-logo.png" alt="Hollyland"></div>
+      <div class="marca-card"><img class="marca-logo" src="logos/oyara-beauty-logo.png" alt="Oyara Beauty"></div>
+      <div class="marca-card"><img class="marca-logo" src="logos/ziva-logo.png" alt="Ziva"></div>
       <div class="marca-card marca-convite">
         <p class="marca-convite-titulo">Aguardando a sua marca.</p>
         <p class="marca-convite-sub">Quem sabe o próximo conteúdo seja o seu?</p>
@@ -649,44 +679,54 @@
     <p class="marcas-nota">Os conteúdos apresentados incluem produções autorais, recebidos e parcerias. A presença de uma marca nesta seção não representa necessariamente vínculo comercial.</p>
   </section>
 
+  <!-- ============================== FEEDBACKS ============================== -->
+  <section id="feedbacks" class="feedbacks reveal stagger">
+    <p class="eyebrow center">feedbacks</p>
+    <h2 class="section-title center">O que as <em>marcas</em> dizem</h2>
+    <div class="feedbacks-grid">
+      <article class="feedback-card">
+        <div class="feedback-logo-wrap"><img class="feedback-logo" src="logos/makeup-pro-logo.png" alt="Makeup PRO"></div>
+        <p class="feedback-marca">Makeup PRO</p>
+        <p class="feedback-destaque">“Superou nossas expectativas, com qualidade, clareza e sutileza.”</p>
+        <img class="feedback-print" src="feedbacks/feedback-makeup-pro.jpg" alt="Print da mensagem de feedback enviada pela Makeup PRO" loading="lazy">
+        <p class="feedback-legenda">Print da mensagem enviada pela marca</p>
+      </article>
+      <article class="feedback-card">
+        <div class="feedback-logo-wrap"><img class="feedback-logo" src="logos/oyara-beauty-logo.png" alt="Oyara Beauty"></div>
+        <p class="feedback-marca">Oyara Beauty</p>
+        <p class="feedback-destaque">“Ela foi muito além do que se propôs a fazer!”</p>
+        <img class="feedback-print" src="feedbacks/feedback-oyara-beauty.jpg" alt="Print da mensagem de feedback enviada pela Oyara Beauty" loading="lazy">
+        <p class="feedback-legenda">Print da mensagem enviada pela marca</p>
+      </article>
+    </div>
+  </section>
+
   <!-- ============================== GALERIA DE FOTOS ============================== -->
   <section id="galeria" class="fotos-ugc reveal stagger">
     <p class="eyebrow center">registros</p>
     <h2 class="section-title center">Fotos <em>Portfólio</em></h2>
     <div class="galeria-grid">
       <div class="galeria-foto placeholder-img" style="background:url('Fotos%20do%20portifolio/loreal%20chuveiro.jpeg') center/cover;"></div>
-      <div class="galeria-foto placeholder-img" style="background:url('Fotos%20do%20portifolio/Solar%20uso.jpeg') center/cover;"></div>
+      <div class="galeria-foto placeholder-img" style="background:url('fotos-oyara/oyara-florescer-foto11.jpg') center/cover;"></div>
       <div class="galeria-foto placeholder-img" style="background:url('Fotos%20do%20portifolio/Foto%20UGC-%20skincare.jpeg') center/cover;"></div>
-      <div class="galeria-foto placeholder-img" style="background:url('Fotos%20do%20portifolio/solar%20aberto.jpeg') center/cover;"></div>
+      <div class="galeria-foto placeholder-img" style="background:url('fotos-oyara/oyara-despertar-foto13.jpg') center/cover;"></div>
       <div class="galeria-foto placeholder-img" style="background:url('Fotos%20do%20portifolio/Foto%20UGC-capsula.jpeg') center/cover;"></div>
       <div class="galeria-foto placeholder-img" style="background:url('Fotos%20do%20portifolio/Foto%20UGC-%20Mo%C3%A7a.jpeg') center/cover;"></div>
       <div class="galeria-foto placeholder-img" style="background:url('Fotos%20do%20portifolio/Fotos%20UGC%20%20academia.JPEG') center/cover;"></div>
+      <div class="galeria-foto placeholder-img" style="background:url('fotos-oyara/oyara-harmonizar-foto25.jpg') center/cover;"></div>
       <div class="galeria-foto placeholder-img" style="background:url('Fotos%20do%20portifolio/dr%20penaut.jpeg') center/cover;"></div>
-      <div class="galeria-foto placeholder-img" style="background:url('P8.jpeg') center/cover;"></div>
-      <div class="galeria-foto placeholder-img" style="background:url('P9.jpeg') center/cover;"></div>
+      <div class="galeria-foto placeholder-img" style="background:url('fotos-oyara/oyara-renascer-foto05.jpg') center/cover;"></div>
       <div class="galeria-foto placeholder-img" style="background:url('MINIMAL%20(1).jpeg') center/cover;"></div>
-      <div class="galeria-foto placeholder-img" style="background:url('MINIMAL%20(2).jpeg') center/cover;"></div>
-      <div class="galeria-foto placeholder-img" style="background:url('P5.jpeg') center/cover;"></div>
+      <div class="galeria-foto placeholder-img" style="background:url('fotos-oyara/oyara-conjunto-foto08.jpg') center/cover;"></div>
       <div class="galeria-foto placeholder-img" style="background:url('Fotos%20do%20portifolio/IMG_1546.PNG') center/cover;"></div>
       <div class="galeria-foto placeholder-img" style="background:url('P13.jpeg') center/cover;"></div>
-      <div class="galeria-foto placeholder-img" style="background:url('P4.jpeg') center/cover;"></div>
+      <div class="galeria-foto placeholder-img" style="background:url('fotos-oyara/oyara-conjunto-foto29.jpg') center/cover;"></div>
       <div class="galeria-foto placeholder-img" style="background:url('Fotos%20do%20portifolio/IMG_2189.PNG') center/cover;"></div>
       <div class="galeria-foto placeholder-img" style="background:url('P7.jpeg') center/cover;"></div>
+      <div class="galeria-foto placeholder-img" style="background:url('Fotos%20do%20portifolio/Solar%20uso.jpeg') center/cover;"></div>
     </div>
   </section>
 
-  <!-- ============================== DEPOIMENTOS (oculta até ter prints/depoimentos reais confirmados; para ativar troque os placeholders e remova as marcas de comentário no início e no fim deste bloco)
-  <section id="depoimentos" class="reveal stagger">
-    <p class="eyebrow center">depoimentos</p>
-    <h2 class="section-title center">O que as <em>marcas</em> dizem</h2>
-    <div class="depoimentos-grid">
-      <div class="depoimento-card">
-        <p class="depoimento-texto">"Texto real do depoimento da marca aqui."</p>
-        <p class="depoimento-autor">Nome da marca</p>
-      </div>
-    </div>
-  </section>
-  ============================================================================== -->
 
   <!-- ============================== SERVIÇOS ============================== -->
   <section id="servicos" class="services reveal stagger">
@@ -791,18 +831,24 @@
   const PORTFOLIO_ITEMS = [
     { title: 'SOUFIT Creatina 3 em 1', categoria: 'Bem-estar', youtubeId: 'Ui2rjdTTltY', capa: 'capas/soufit-creatina.jpg', formato: 'Demonstração', destaque: true },
     { title: 'Hollyland Lark M3', categoria: 'UGC Tech', youtubeId: 'QerG6mFZT4E', capa: 'capas/hollyland-lark-m3.jpg', formato: 'Demonstração', destaque: true },
-    { title: 'Makeup PRO', categoria: 'Beleza', youtubeId: '0rGQkMUFHLU', capa: 'capas/makeup-pro.jpg', formato: 'Demonstração', destaque: true },
+    { title: 'Oyara Beauty Florescer', categoria: 'Beleza', youtubeId: 'Vhaj2wrFVKQ', capa: 'capas/oyara-florescer.jpg', formato: 'Demonstração', destaque: true },
     { title: 'Nestlé Vital', categoria: 'Bem-estar', youtubeId: 'hOjvuJp-wOs', capa: 'capas/nestle-vital.jpg', formato: 'Demonstração', destaque: true },
+    { title: 'Makeup PRO', categoria: 'Beleza', youtubeId: '0rGQkMUFHLU', capa: 'capas/makeup-pro.jpg', formato: 'Demonstração', destaque: true },
     { title: 'Minimal Sérum GHK-CU', categoria: 'Beleza', youtubeId: 'OiuBXKk--KY', capa: 'capas/minimal-ghk-cu.jpg', formato: 'Demonstração', destaque: true },
     { title: "L'Oréal Absolut Repair Molecular", categoria: 'Beleza', youtubeId: 'uDWejYLHUKY', capa: 'capas/loreal-absolut-repair.jpg', formato: 'Demonstração', destaque: true },
     { title: 'Unboxing Dolce Gusto', categoria: 'Lifestyle', youtubeId: 'PkcWKAhvmfE', capa: "Fotos%20do%20portifolio/Capa%20video%20umboxing.jpeg", formato: 'Unboxing', destaque: true },
+    { title: 'Oyara Beauty Harmonizar', categoria: 'Beleza', youtubeId: 'UEEXAuH7oPo', capa: 'capas/oyara-harmonizar.jpg', formato: 'Demonstração', destaque: false },
+    { title: 'Oyara Beauty Despertar', categoria: 'Beleza', youtubeId: 'ST4CmgfruA0', capa: 'capas/oyara-despertar.jpg', formato: 'Demonstração', destaque: false },
+    { title: 'Oyara Beauty Renascer', categoria: 'Beleza', youtubeId: 'BbxGze-m_x4', capa: 'capas/oyara-renascer.jpg', formato: 'Demonstração', destaque: false },
+    { title: 'Ziva Saúde Íntima Sem Tabu', categoria: 'Bem-estar', youtubeId: 'jMEjh7HYNdY', capa: 'capas/ziva-saude-intima.jpg', formato: 'Demonstração', destaque: false },
+    { title: 'Ziva Unboxing', categoria: 'Bem-estar', youtubeId: 'vTW9YQQp-h8', capa: 'capas/ziva-unboxing.jpg', formato: 'Unboxing', destaque: false },
+    { title: 'Unboxing Soufit', categoria: 'Bem-estar', youtubeId: '7FyBoSFuC_8', capa: 'Soufit%20(1).JPEG', formato: 'Unboxing', destaque: false },
     { title: 'Creamy', categoria: 'Beleza', youtubeId: 'AI9EBIH4CQM', capa: 'Fotos%20do%20portifolio/capa-skincare.PNG', formato: 'Demonstração', destaque: false },
     { title: 'lio.', categoria: 'Beleza', youtubeId: 'NhxP260t1e0', capa: 'P13.jpeg', formato: 'Demonstração', destaque: false },
-    { title: "Hair Care L'Oréal Paris", categoria: 'Beleza', youtubeId: 'a8Ji5Qcw0Ro', capa: "Fotos%20do%20portifolio/Capa%20HAIR%20CARE%20LOREAL-%20PARIS.PNG", formato: 'Demonstração', destaque: false },
-    { title: 'Allfit', categoria: 'Bem-estar', youtubeId: 'I86MxvOp4sA', capa: 'Fotos%20do%20portifolio/Capa%203%20looks.jpeg', posicao: 'center top', formato: 'Lifestyle', destaque: false },
     { title: 'Mesa Leite Moça', categoria: 'Lifestyle', youtubeId: 'V1KkCDmo7og', capa: 'mesa%20posta%20Mo%C3%A7a.jpeg', formato: 'Lifestyle', destaque: false },
-    { title: 'Fone Basike', categoria: 'UGC Tech', youtubeId: 'l4k6HZBeilQ', formato: 'Demonstração', destaque: false },
-    { title: 'Unboxing Soufit', categoria: 'Bem-estar', youtubeId: '7FyBoSFuC_8', capa: 'Soufit%20(1).JPEG', formato: 'Unboxing', destaque: false },
+    { title: 'Allfit', categoria: 'Bem-estar', youtubeId: 'I86MxvOp4sA', capa: 'Fotos%20do%20portifolio/Capa%203%20looks.jpeg', posicao: 'center top', formato: 'Lifestyle', destaque: false },
+    { title: "Hair Care L'Oréal Paris", categoria: 'Beleza', youtubeId: 'a8Ji5Qcw0Ro', capa: "Fotos%20do%20portifolio/Capa%20HAIR%20CARE%20LOREAL-%20PARIS.PNG", formato: 'Demonstração', destaque: false },
+    { title: 'Fone Basike', categoria: 'UGC Tech', youtubeId: 'l4k6HZBeilQ', capa: 'capas/fone-basike.jpg', formato: 'Demonstração', destaque: false },
   ];
   try {
   PORTFOLIO_ITEMS.forEach(item => {
