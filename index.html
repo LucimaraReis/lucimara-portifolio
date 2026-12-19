@@ -4,14 +4,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Lucimara Reis · Criadora UGC</title>
-<meta name="description" content="Lucimara Reis — Criadora UGC especializada em beleza, bem-estar, lifestyle, moda, casa & decoração, tecnologia, pet e maternidade.">
+<meta name="description" content="Lucimara Reis — Criadora UGC especializada em beleza, bem-estar, lifestyle e UGC Tech, além de moda, casa & decoração, tecnologia, pet e maternidade.">
 
 <!-- PRÉVIA DO LINK (imagem que aparece ao enviar o site no WhatsApp, Instagram etc.) -->
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="Lucimara Reis">
 <meta property="og:title" content="Lucimara Reis · Criadora UGC">
-<meta property="og:description" content="UGC Creator 40+ · Beleza, bem-estar e lifestyle. Conheça meu portfólio.">
+<meta property="og:description" content="UGC Creator 40+ · Beleza, bem-estar, lifestyle e UGC Tech. Conheça meu portfólio.">
 <meta property="og:image" content="https://lucimarareis.com/capa-site.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
@@ -562,7 +562,7 @@
     <div class="hero-left">
       <p class="hero-greeting">Olá, eu sou</p>
       <h1 class="hero-title">Lucimara <em>Reis</em></h1>
-      <p class="hero-role">UGC Creator 40+<br>Beleza, bem-estar e lifestyle</p>
+      <p class="hero-role">UGC Creator 40+<br>Beleza, bem-estar, lifestyle e UGC Tech</p>
       <p class="hero-tagline">Experiência em vendas. Conteúdo com olhar de quem entende o cliente.</p>
       <div class="hero-actions">
         <a href="#portfolio" class="btn btn-solid">ver meus vídeos</a>
@@ -591,8 +591,8 @@
   <!-- ============================== FAIXA ROLANTE ============================== -->
   <div class="ticker">
     <div class="ticker-track">
-      <span>BELEZA</span><span>·</span><span>BEM-ESTAR</span><span>·</span><span>LIFESTYLE</span><span>·</span><span>MODA</span><span>·</span><span>CASA &amp; DECORAÇÃO</span><span>·</span><span>TECNOLOGIA</span><span>·</span><span>PET</span><span>·</span><span>MATERNIDADE</span><span>·</span>
-      <span>BELEZA</span><span>·</span><span>BEM-ESTAR</span><span>·</span><span>LIFESTYLE</span><span>·</span><span>MODA</span><span>·</span><span>CASA &amp; DECORAÇÃO</span><span>·</span><span>TECNOLOGIA</span><span>·</span><span>PET</span><span>·</span><span>MATERNIDADE</span><span>·</span>
+      <span>BELEZA</span><span>·</span><span>BEM-ESTAR</span><span>·</span><span>LIFESTYLE</span><span>·</span><span>MODA</span><span>·</span><span>CASA &amp; DECORAÇÃO</span><span>·</span><span>UGC TECH</span><span>·</span><span>PET</span><span>·</span><span>MATERNIDADE</span><span>·</span>
+      <span>BELEZA</span><span>·</span><span>BEM-ESTAR</span><span>·</span><span>LIFESTYLE</span><span>·</span><span>MODA</span><span>·</span><span>CASA &amp; DECORAÇÃO</span><span>·</span><span>UGC TECH</span><span>·</span><span>PET</span><span>·</span><span>MATERNIDADE</span><span>·</span>
     </div>
   </div>
 
@@ -639,6 +639,8 @@
       <div class="marca-card"><img class="marca-logo" src="basike.jpg" alt="basike"></div>
       <div class="marca-card"><img class="marca-logo" src="Leite_Mo%C3%A7a.jpg" alt="Nestlé Moça"></div>
       <div class="marca-card"><img class="marca-logo" src="WhatsApp%20Image%202026-09-29%20at%2015.19.54.jpeg" alt="Minimal Skincare"></div>
+      <div class="marca-card"><span>Makeup PRO</span></div>
+      <div class="marca-card"><span>Hollyland</span></div>
       <div class="marca-card marca-convite">
         <p class="marca-convite-titulo">Aguardando a sua marca.</p>
         <p class="marca-convite-sub">Quem sabe o próximo conteúdo seja o seu?</p>
@@ -779,25 +781,28 @@
   // CATEGORIAS TRAVADAS: só use uma das categorias abaixo (definidas pela
   // Lucimara). NÃO crie uma categoria nova aqui sem ela pedir explicitamente —
   // se um item usar uma categoria fora da lista, um aviso aparece no console.
-  const ALLOWED_CATEGORIES = ['Beleza', 'Lifestyle', 'Bem-estar'];
+  // Em 19/12/2026, a Lucimara pediu explicitamente a nova categoria
+  // "UGC Tech", para o ramo de tecnologia dela (Fone Basike, microfone
+  // Hollyland Lark M3 e tripé Ulanzi, estes dois quando tiverem youtubeId).
+  const ALLOWED_CATEGORIES = ['Beleza', 'Lifestyle', 'Bem-estar', 'UGC Tech'];
   // "destaque: true" = aparece na primeira visualização (6 a 8 vídeos).
   // Os demais só aparecem depois que a pessoa clica em "ver mais trabalhos".
   // "formato" = etiqueta curta mostrada abaixo do vídeo (Demonstração, Unboxing, Depoimento, Conteúdo narrado, Lifestyle...).
   const PORTFOLIO_ITEMS = [
-    { title: "Hair Care L'Oréal Paris", categoria: 'Beleza', youtubeId: 'a8Ji5Qcw0Ro', capa: "Fotos%20do%20portifolio/Capa%20HAIR%20CARE%20LOREAL-%20PARIS.PNG", formato: 'Demonstração', destaque: true },
-    { title: "L'Oréal – P. Solar", categoria: 'Beleza', youtubeId: 'KHP_UsGQw1Q', capa: "Fotos%20do%20portifolio/IMG_1714.JPEG", formato: 'Demonstração', destaque: false },
-    { title: 'Creamy', categoria: 'Beleza', youtubeId: 'AI9EBIH4CQM', capa: 'Fotos%20do%20portifolio/capa-skincare.PNG', formato: 'Demonstração', destaque: true },
-    { title: 'Café - Dolce Gusto', categoria: 'Lifestyle', youtubeId: 'KEbSoilLdAw', capa: "Fotos%20do%20portifolio/Capa%20video%20Lifestyle.jpeg", formato: 'Demonstração', destaque: true },
+    { title: 'SOUFIT Creatina 3 em 1', categoria: 'Bem-estar', youtubeId: 'Ui2rjdTTltY', capa: 'capas/soufit-creatina.jpg', formato: 'Demonstração', destaque: true },
+    { title: 'Hollyland Lark M3', categoria: 'UGC Tech', youtubeId: 'QerG6mFZT4E', capa: 'capas/hollyland-lark-m3.jpg', formato: 'Demonstração', destaque: true },
+    { title: 'Makeup PRO', categoria: 'Beleza', youtubeId: '0rGQkMUFHLU', capa: 'capas/makeup-pro.jpg', formato: 'Demonstração', destaque: true },
+    { title: 'Nestlé Vital', categoria: 'Bem-estar', youtubeId: 'hOjvuJp-wOs', capa: 'capas/nestle-vital.jpg', formato: 'Demonstração', destaque: true },
+    { title: 'Minimal Sérum GHK-CU', categoria: 'Beleza', youtubeId: 'OiuBXKk--KY', capa: 'capas/minimal-ghk-cu.jpg', formato: 'Demonstração', destaque: true },
+    { title: "L'Oréal Absolut Repair Molecular", categoria: 'Beleza', youtubeId: 'uDWejYLHUKY', capa: 'capas/loreal-absolut-repair.jpg', formato: 'Demonstração', destaque: true },
     { title: 'Unboxing Dolce Gusto', categoria: 'Lifestyle', youtubeId: 'PkcWKAhvmfE', capa: "Fotos%20do%20portifolio/Capa%20video%20umboxing.jpeg", formato: 'Unboxing', destaque: true },
-    { title: 'Medo de Short', categoria: 'Bem-estar', youtubeId: 'Ead3KnMdNuY', capa: 'Fotos%20do%20portifolio/crwn.jpeg', formato: 'Conteúdo narrado', destaque: false },
-    { title: 'Allfit', categoria: 'Bem-estar', youtubeId: 'I86MxvOp4sA', capa: 'Fotos%20do%20portifolio/Capa%203%20looks.jpeg', posicao: 'center top', formato: 'Lifestyle', destaque: true },
-    { title: 'Fone Basike', categoria: 'Lifestyle', youtubeId: 'l4k6HZBeilQ', formato: 'Demonstração', destaque: false },
-    { title: 'Minimal testando', categoria: 'Beleza', youtubeId: 'pDB0Pk0zBPg', capa: 'MINIMAL%20(2).jpeg', formato: 'Demonstração', destaque: false },
-    { title: 'Minimal GHK_CU', categoria: 'Beleza', youtubeId: '8iIEIhRDcyw', capa: 'MINIMAL%203.jpeg', formato: 'Demonstração', destaque: false },
-    { title: 'Mesa Leite Moça', categoria: 'Lifestyle', youtubeId: 'V1KkCDmo7og', capa: 'mesa%20posta%20Mo%C3%A7a.jpeg', formato: 'Lifestyle', destaque: true },
-    { title: 'Short Minimal', categoria: 'Beleza', youtubeId: 'cQ7n4c7emL8', capa: 'MINIMAL%20(1).jpeg', formato: 'Demonstração', destaque: false },
-    { title: 'Unboxing Soufit', categoria: 'Bem-estar', youtubeId: '7FyBoSFuC_8', capa: 'Soufit%20(1).JPEG', formato: 'Unboxing', destaque: true },
-    { title: 'lio.', categoria: 'Beleza', youtubeId: 'NhxP260t1e0', capa: 'P13.jpeg', formato: 'Demonstração', destaque: true },
+    { title: 'Creamy', categoria: 'Beleza', youtubeId: 'AI9EBIH4CQM', capa: 'Fotos%20do%20portifolio/capa-skincare.PNG', formato: 'Demonstração', destaque: false },
+    { title: 'lio.', categoria: 'Beleza', youtubeId: 'NhxP260t1e0', capa: 'P13.jpeg', formato: 'Demonstração', destaque: false },
+    { title: "Hair Care L'Oréal Paris", categoria: 'Beleza', youtubeId: 'a8Ji5Qcw0Ro', capa: "Fotos%20do%20portifolio/Capa%20HAIR%20CARE%20LOREAL-%20PARIS.PNG", formato: 'Demonstração', destaque: false },
+    { title: 'Allfit', categoria: 'Bem-estar', youtubeId: 'I86MxvOp4sA', capa: 'Fotos%20do%20portifolio/Capa%203%20looks.jpeg', posicao: 'center top', formato: 'Lifestyle', destaque: false },
+    { title: 'Mesa Leite Moça', categoria: 'Lifestyle', youtubeId: 'V1KkCDmo7og', capa: 'mesa%20posta%20Mo%C3%A7a.jpeg', formato: 'Lifestyle', destaque: false },
+    { title: 'Fone Basike', categoria: 'UGC Tech', youtubeId: 'l4k6HZBeilQ', formato: 'Demonstração', destaque: false },
+    { title: 'Unboxing Soufit', categoria: 'Bem-estar', youtubeId: '7FyBoSFuC_8', capa: 'Soufit%20(1).JPEG', formato: 'Unboxing', destaque: false },
   ];
   try {
   PORTFOLIO_ITEMS.forEach(item => {
